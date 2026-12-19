@@ -1,4 +1,4 @@
-# 🚀 TaskFlow — Gestão de Tarefas
+#  TaskFlow — Gestão de Tarefas
 
 ## 1. Apresentação do Projeto
 
@@ -117,9 +117,3 @@ Não foram utilizadas funcionalidades de CSS, JavaScript, bases de dados ou Back
 
 ---
 
-**Projeto:** TaskFlow  
-**Curso:** Técnico de Programação Fullstack  
-**Módulo:** 1 e 2  
-**Ano:** 2026
-
-© 2026 TaskFlow — Projeto Integrador.
