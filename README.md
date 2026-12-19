@@ -209,11 +209,6 @@ Entre as funcionalidades previstas encontram-se:
 - Melhorias na apresentação da lista de tarefas.
 - Criação de uma interface mais intuitiva e acessível.
 
-## 10. Objetivo Final
-
-O objetivo final do projeto TaskFlow é desenvolver uma aplicação funcional de gestão de tarefas, que permita ao utilizador organizar as suas atividades de forma simples, rápida e eficiente.
-
-Este projeto representa também uma oportunidade para aplicar os conhecimentos adquiridos ao longo do curso de Técnico de Programação Fullstack, desenvolvendo competências de lógica de programação, estruturação Web, organização de projetos e utilização de ferramentas de desenvolvimento.
 
 ---
 
