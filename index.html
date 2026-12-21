@@ -1,82 +1,59 @@
-
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="TaskFlow - Aplicação de organização e gestão de tarefas.">
-    <title>TaskFlow | Gestão de Tarefas</title>
+ <link rel="stylesheet" href="style.css">
+    <title>TaskFlow - Gestão de Tarefas</title>
 </head>
-
 <body>
 
-    <!-- Cabeçalho -->
     <header>
         <h1>TaskFlow</h1>
-        <p>Organiza as tuas tarefas de forma simples!</p>
+        <p>Organização e gestão de tarefas</p>
 
-        <!-- Navegação -->
         <nav aria-label="Navegação principal">
             <ul>
                 <li><a href="#inicio">Início</a></li>
-                <li><a href="#nova-tarefa">Adicionar tarefa</a></li>
-                <li><a href="#minhas-tarefas">Minhas tarefas</a></li>
+                <li><a href="#adicionar">Adicionar tarefa</a></li>
+                <li><a href="#tarefas">Minhas tarefas</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-
-        <!-- Início -->
         <section id="inicio">
-            <h2>Bem-vindo ao TaskFlow</h2>
-            <p>
-                O TaskFlow é uma aplicação criada para ajudar
-                na organização e gestão de tarefas diárias.
-            </p>
+            <h2>Bem-vindo ao TaskFlow!</h2>
+            <p>Organize as suas atividades e acompanhe as suas tarefas.</p>
         </section>
 
-        <!-- CREATE: Criar tarefa -->
-        <section id="nova-tarefa">
+        <section id="adicionar">
             <h2>Adicionar nova tarefa</h2>
 
             <form action="#" method="get">
 
                 <div>
                     <label for="titulo">Título da tarefa:</label>
-                    <input
-                        type="text"
-                        id="titulo"
-                        name="titulo"
-                        placeholder="Escreve o título da tarefa"
-                        required
-                        maxlength="100">
+                    <input type="text" id="titulo" name="titulo"
+                           placeholder="Escreva o título" required>
                 </div>
 
                 <div>
                     <label for="descricao">Descrição:</label>
-                    <textarea
-                        id="descricao"
-                        name="descricao"
-                        placeholder="Descreve a tarefa"
-                        required
-                        rows="4">
-                    </textarea>
+                    <textarea id="descricao" name="descricao"
+                              placeholder="Descreva a tarefa" required></textarea>
                 </div>
 
                 <div>
-                    <label for="data-limite">Data limite:</label>
-                    <input
-                        type="date"
-                        id="data-limite"
-                        name="data-limite"
-                        required>
+                    <label for="data">Data limite:</label>
+                    <input type="date" id="data" name="data" required>
                 </div>
 
                 <div>
                     <label for="prioridade">Prioridade:</label>
                     <select id="prioridade" name="prioridade" required>
-                        <option value="">Seleciona uma prioridade</option>
+                        <option value="">Selecione</option>
                         <option value="baixa">Baixa</option>
                         <option value="media">Média</option>
                         <option value="alta">Alta</option>
@@ -88,79 +65,51 @@
             </form>
         </section>
 
-        <!-- READ: Consultar tarefas -->
-        <section id="minhas-tarefas">
+        <section id="tarefas">
             <h2>Minhas tarefas</h2>
 
-            <ul>
+            <article>
+                <h3>Estudar HTML</h3>
+                <p>Rever os conteúdos do Módulo 2.</p>
+                <p>Data limite: 20/12/2026</p>
+                <p>Prioridade: Alta</p>
+                <p>Estado: Pendente</p>
 
-                <li>
-                    <article>
-                        <h3>Estudar HTML</h3>
-                        <p>Rever os conteúdos do Módulo 2.</p>
-                        <p><strong>Data limite:</strong> 18/12/2026</p>
-                        <p><strong>Prioridade:</strong> Alta</p>
-                        <p><strong>Estado:</strong> Pendente</p>
+                <button type="button">Editar tarefa</button>
+                <button type="button">Concluir tarefa</button>
+                <button type="button">Eliminar tarefa</button>
+            </article>
 
-                        <!-- UPDATE: Alterar estado -->
-                        <label for="estado-1">Concluída:</label>
-                        <input type="checkbox" id="estado-1" name="estado-1">
+            <article>
+                <h3>Organizar trabalhos</h3>
+                <p>Organizar os ficheiros do curso.</p>
+                <p>Data limite: 22/12/2026</p>
+                <p>Prioridade: Média</p>
+                <p>Estado: Pendente</p>
 
-                        <!-- UPDATE: Editar -->
-                        <button type="button">Editar tarefa</button>
+                <button type="button">Editar tarefa</button>
+                <button type="button">Concluir tarefa</button>
+                <button type="button">Eliminar tarefa</button>
+            </article>
 
-                        <!-- DELETE: Eliminar -->
-                        <button type="button">Eliminar tarefa</button>
-                    </article>
-                </li>
+            <article>
+                <h3>Entregar projeto TaskFlow</h3>
+                <p>Preparar e entregar o projeto do curso.</p>
+                <p>Data limite: 25/12/2026</p>
+                <p>Prioridade: Baixa</p>
+                <p>Estado: Concluída</p>
 
-                <li>
-                    <article>
-                        <h3>Organizar apontamentos</h3>
-                        <p>Organizar os resumos das aulas.</p>
-                        <p><strong>Data limite:</strong> 19/12/2026</p>
-                        <p><strong>Prioridade:</strong> Média</p>
-                        <p><strong>Estado:</strong> Pendente</p>
-
-                        <label for="estado-2">Concluída:</label>
-                        <input type="checkbox" id="estado-2" name="estado-2">
-
-                        <button type="button">Editar tarefa</button>
-                        <button type="button">Eliminar tarefa</button>
-                    </article>
-                </li>
-
-                <li>
-                    <article>
-                        <h3>Entregar trabalho TaskFlow</h3>
-                        <p>Finalizar e entregar o projeto do curso.</p>
-                        <p><strong>Data limite:</strong> 22/12/2026</p>
-                        <p><strong>Prioridade:</strong> Alta</p>
-                        <p><strong>Estado:</strong> Concluída</p>
-
-                        <label for="estado-3">Concluída:</label>
-                        <input
-                            type="checkbox"
-                            id="estado-3"
-                            name="estado-3"
-                            checked>
-
-                        <button type="button">Editar tarefa</button>
-                        <button type="button">Eliminar tarefa</button>
-                    </article>
-                </li>
-
-            </ul>
+                <button type="button">Editar tarefa</button>
+                <button type="button">Reabrir tarefa</button>
+                <button type="button">Eliminar tarefa</button>
+            </article>
         </section>
-
     </main>
 
-    <!-- Rodapé -->
     <footer>
-        <p>&copy; 2026 TaskFlow - Projeto Integrador.</p>
-        <p>Desenvolvido no âmbito do curso Técnico de Programação Fullstack.</p>
+        <p>TaskFlow - Projeto Integrador</p>
+        <p>Módulo 2 - Estrutura HTML</p>
     </footer>
 
 </body>
 </html>
-
